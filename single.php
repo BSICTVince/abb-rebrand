@@ -4,12 +4,14 @@
  */
 get_header();
 while ( have_posts() ) : the_post();
-	$is_guide = abb_is_guide();
+	$kind     = abb_article_kind();
+	$is_guide = 'blog' !== $kind; // guides and knowledge base articles share the lesson layout (contents list beside the article)
+	$kind_label = [ 'guide' => 'Guide', 'kb' => 'Knowledge Base', 'blog' => 'Blog' ][ $kind ];
 	$topic    = abb_primary_topic();
 	list( $content, $toc ) = abb_toc( apply_filters( 'the_content', get_the_content() ) );
 	$author   = get_the_author() ?: 'Jacqui Cubis';
 	$mins     = abb_reading_time();
-	$crumb_ln = $is_guide ? [ 'Guides', '/guide/' ] : [ 'Blog', '/blog/' ];
+	$crumb_ln = [ 'guide' => [ 'Guides', '/guide/' ], 'kb' => [ 'Knowledge Base', '/knowledgebase/' ], 'blog' => [ 'Blog', '/blog/' ] ][ $kind ];
 	$thumb    = get_the_post_thumbnail_url( null, 'full' );
 	$avatar   = get_avatar_url( get_the_author_meta( 'ID' ), [ 'size' => 80 ] );
 ?>
@@ -19,8 +21,8 @@ while ( have_posts() ) : the_post();
   <header class="bg-sand">
     <div class="mx-auto max-w-7xl px-4 md:px-6 py-12 md:py-16 grid lg:grid-cols-[1.3fr_1fr] gap-10 items-center">
       <div>
-        <nav class="text-sm text-ink/55" aria-label="Breadcrumb"><a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="hover:text-ink">Home</a> <span class="mx-2">/</span> <a href="<?php echo esc_url( home_url( '/guide/' ) ); ?>" class="hover:text-ink">Guides</a> <span class="mx-2">/</span> <?php the_title(); ?></nav>
-        <p class="mt-6 eyebrow text-ink/55">Guide<?php echo $topic ? ' · ' . esc_html( $topic->name ) : ''; ?></p>
+        <nav class="text-sm text-ink/55" aria-label="Breadcrumb"><a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="hover:text-ink">Home</a> <span class="mx-2">/</span> <a href="<?php echo esc_url( home_url( $crumb_ln[1] ) ); ?>" class="hover:text-ink"><?php echo esc_html( $crumb_ln[0] ); ?></a> <span class="mx-2">/</span> <?php the_title(); ?></nav>
+        <p class="mt-6 eyebrow text-ink/55"><?php echo esc_html( $kind_label ); ?><?php echo $topic ? ' · ' . esc_html( $topic->name ) : ''; ?></p>
         <h1 class="mt-3 font-display font-semibold text-4xl md:text-5xl leading-[1.08]"><?php the_title(); ?></h1>
         <?php if ( has_excerpt() ) : ?><p class="mt-5 text-lg text-ink/75"><?php echo esc_html( get_the_excerpt() ); ?></p><?php endif; ?>
         <p class="mt-5 text-sm text-ink/60">By <span class="font-semibold text-ink"><?php echo esc_html( $author ); ?></span>, Registered BAS Agent · Updated <time datetime="<?php echo esc_attr( get_the_modified_date( 'c' ) ); ?>"><?php echo esc_html( get_the_modified_date( 'j M Y' ) ); ?></time> · <?php echo (int) $mins; ?> min read</p>

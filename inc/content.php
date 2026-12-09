@@ -3,6 +3,10 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 /** Guides are ordinary posts in the "guide" category (that is how the live site already stores them). */
 function abb_is_guide( $post = null ) { return has_category( 'guide', $post ); }
+/** A knowledge base article: a post in the knowledge-base category (or one of its child categories) that is not also a guide. */
+function abb_is_kb( $post = null ) { return ! abb_is_guide( $post ) && has_category( 'knowledge-base', $post ); }
+/** blog, guide or kb. Every article uses single.php; this picks the layout and the labels. */
+function abb_article_kind( $post = null ) { return abb_is_guide( $post ) ? 'guide' : ( abb_is_kb( $post ) ? 'kb' : 'blog' ); }
 
 /** Categories to offer as topic chips: real ones with a few posts, not housekeeping ones. */
 function abb_topics( $limit = 8 ) {
@@ -69,7 +73,7 @@ add_filter( 'excerpt_length', function () { return 28; } );
  * (live from Google, no widget plugin). Falls back to the Trustindex shortcode while that is not set up.
  */
 function abb_reviews_source() {
-	if ( function_exists( 'weavit_google_reviews' ) && ( $data = weavit_google_reviews() ) ) {
+	if ( function_exists( 'weavit_google_reviews' ) && defined( 'WEAVIT_GREVIEWS_OPTION' ) && ( $data = weavit_google_reviews() ) ) {
 		$list = [];
 		foreach ( weavit_google_reviews_list( 5, 1 ) as $r ) {
 			$list[] = [ 'name' => $r['author'], 'date' => '', 'when' => $r['when'], 'avatar' => $r['photo'], 'stars' => $r['rating'], 'text' => $r['text'] ];

@@ -31,3 +31,22 @@ add_action( 'wp_enqueue_scripts', function () {
 		wp_enqueue_script( 'abb-page', $uri . "/assets/js/pages/$page.js", [ 'abb-theme' ], $ver( "assets/js/pages/$page.js" ), $defer );
 	}
 }, 20 );
+
+
+/**
+ * Designed pages and articles no longer use Elementor. Its front-end scripts and styles would only add weight
+ * (and console errors, because there is no Elementor config on these pages), so they are dropped there.
+ * Pages still built in Elementor (the fallback page.php) keep them.
+ */
+add_action( 'wp_enqueue_scripts', function () {
+	$designed = abb_current_page() || is_singular( 'post' ) || is_home() || is_archive() || is_404() || is_search();
+	if ( ! $designed ) {
+		return;
+	}
+	foreach ( [ 'elementor-frontend', 'elementor-pro-frontend', 'elementor-pro-webpack-runtime', 'elementor-webpack-runtime', 'elementor-frontend-modules', 'pro-elements-handlers', 'pro-preloaded-elements-handlers', 'swiper', 'e-sticky' ] as $h ) {
+		wp_dequeue_script( $h );
+	}
+	foreach ( [ 'elementor-frontend', 'elementor-pro', 'elementor-icons', 'elementor-common', 'swiper', 'e-swiper', 'elementor-global', 'elementor-post-' . get_queried_object_id() ] as $h ) {
+		wp_dequeue_style( $h );
+	}
+}, 100 );
