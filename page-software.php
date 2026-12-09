@@ -17,7 +17,7 @@ get_header();
     <h1 class="mt-6 font-display font-semibold text-4xl sm:text-5xl lg:text-6xl leading-[1.05] max-w-3xl">Cloud accounting software: <span class="text-brand">Xero, QuickBooks, Dext and Hubdoc.</span></h1>
     <p class="mt-5 text-lg text-white/85 max-w-xl">Smart software does the routine work. We set it up, keep it running, and explain what it's telling you.</p>
     <div class="mt-8 flex flex-wrap gap-3">
-      <a href="/#book" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Book a free clarity chat</a>
+      <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Book a free clarity chat</a>
       <a href="#cloud-accounting" class="rounded-full border border-white/50 px-6 py-3 font-medium hover:bg-white/10 transition">How moving to the cloud works</a>
     </div>
   </div>
@@ -113,7 +113,7 @@ get_header();
     </div>
     <div class="flex flex-wrap gap-3 lg:justify-end">
       <a href="/clarity-check/" data-clarity-cta class="rounded-full bg-brand text-ink px-7 py-3.5 font-semibold hover:bg-white transition">Take the Clarity Check</a>
-      <a href="/#book" class="rounded-full border border-white/50 px-7 py-3.5 font-medium hover:bg-white/10 transition">Book a free clarity chat</a>
+      <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="rounded-full border border-white/50 px-7 py-3.5 font-medium hover:bg-white/10 transition">Book a free clarity chat</a>
     </div>
   </div>
 </section>

@@ -15,7 +15,7 @@ get_header();
     <p class="mt-5 text-lg text-white/85 max-w-2xl">Accountants and advisers are central to how we work. We keep your clients' books up to date and tidy, lodge BAS and payroll on time, and keep you in the loop when the client authorises us to.</p>
     <div class="mt-8 flex flex-wrap gap-3">
       <a href="/contact-us/" class="rounded-full bg-brand text-ink px-7 py-3.5 font-semibold hover:bg-white transition">Refer a client</a>
-      <a href="/#book" class="rounded-full border-2 border-white px-7 py-3.5 font-semibold hover:bg-white hover:text-ink transition">Book a free chat</a>
+      <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="rounded-full border-2 border-white px-7 py-3.5 font-semibold hover:bg-white hover:text-ink transition">Book a free chat</a>
     </div>
   </div>
 </section>

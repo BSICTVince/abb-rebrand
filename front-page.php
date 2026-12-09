@@ -46,7 +46,7 @@ get_header();
           <p class="font-display font-semibold text-[2.3rem] sm:text-5xl lg:text-6xl leading-[1.04]">Your numbers, explained. <span class="text-brand">Your next step, clear.</span></p>
           <p class="mt-5 text-base md:text-lg text-white/85 max-w-lg">Receipts, invoices, BAS dates. We keep it all right, then tell you in plain English what it means. Built for trades, construction and manufacturing businesses with staff.</p>
           <div class="mt-7 flex flex-wrap gap-3">
-            <a href="#book" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Book a free clarity chat</a>
+            <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Book a free clarity chat</a>
             <a href="#translate" class="hidden sm:inline-block rounded-full border border-white/50 px-6 py-3 font-medium hover:bg-white/10 transition">See the difference</a>
           </div>
           <p class="mt-4 text-sm text-white/80">Are you an accountant? <a href="#accountants" class="font-semibold underline underline-offset-4 hover:text-white">See how we work alongside you</a>.</p>
@@ -66,7 +66,7 @@ get_header();
           <h2 class="font-display font-semibold text-[2.1rem] sm:text-5xl leading-[1.06]">Grow the business. <span class="text-brand">Still get home for dinner.</span></h2>
           <p class="mt-5 text-base md:text-lg text-white/85 max-w-lg">More time for your business and your family, with people who know your numbers.</p>
           <div class="mt-7 flex flex-wrap gap-3">
-            <a href="#book" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Book a free clarity chat</a>
+            <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Book a free clarity chat</a>
           </div>
           <a href="#proof" class="mt-6 inline-flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-white/80 hover:text-white">
             <span class="flex items-center gap-1.5"><svg width="14" height="14" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg><span data-review-count>Google reviews</span></span>
@@ -167,7 +167,7 @@ get_header();
         <h3 class="font-display font-semibold text-2xl md:text-3xl">Trades, construction and manufacturing businesses with staff.</h3>
         <p class="mt-3 text-white/80">Owners who want to grow, and still have time for family.</p>
         <ul class="mt-5 space-y-2 text-[15px] text-white/90"><li class="flex gap-3"><svg class="mt-1 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg><span>Staff to pay, with payroll and super every cycle</span></li><li class="flex gap-3"><svg class="mt-1 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg><span>Numbers to read every week: wages, job margins, cash</span></li><li class="flex gap-3"><svg class="mt-1 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg><span>Trades, construction and manufacturing. We also work with any business.</span></li></ul>
-        <div class="mt-auto pt-7"><a href="#book" class="inline-block rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Book a free clarity chat</a></div>
+        <div class="mt-auto pt-7"><a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="inline-block rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Book a free clarity chat</a></div>
       </div>
     </article>
     <article class="flex flex-col overflow-hidden rounded-3xl bg-sand">
@@ -178,7 +178,7 @@ get_header();
         <p class="mt-3 text-ink/75">Not ready for ongoing support? A one-off Next-Stage Session gets you set up for what comes next.</p>
         <ul class="mt-5 space-y-2 text-[15px] text-ink/85"><li class="flex gap-3"><svg class="mt-1 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg><span>Where you are now, in plain English</span></li><li class="flex gap-3"><svg class="mt-1 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg><span>Where your books stand, and what the numbers show</span></li><li class="flex gap-3"><svg class="mt-1 h-4 w-4 shrink-0 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg><span>The right software and set-up for the next stage</span></li></ul>
         <div class="mt-auto pt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
-          <a href="#book" class="inline-block rounded-full bg-ink text-white px-6 py-3 font-semibold hover:bg-black transition">Book a Next-Stage Session</a>
+          <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="inline-block rounded-full bg-ink text-white px-6 py-3 font-semibold hover:bg-black transition">Book a Next-Stage Session</a>
           <a href="/clarity-check/" data-clarity-cta class="text-sm font-semibold underline underline-offset-4 hover:text-ink/70">Or take the 2-minute Clarity Check</a>
         </div>
       </div>

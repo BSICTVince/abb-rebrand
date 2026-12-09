@@ -16,7 +16,7 @@ get_header();
     <h1 class="mt-6 font-display font-semibold text-4xl sm:text-5xl lg:text-6xl leading-[1.05] max-w-3xl">Start-up bookkeeping setup and training, <span class="text-brand">from day one.</span></h1>
     <p class="mt-5 text-lg text-white/85 max-w-xl">Choose the right software, set it up properly, and learn to read your own numbers from the first month.</p>
     <div class="mt-8 flex flex-wrap gap-3">
-      <a href="/#book" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Book a free clarity chat</a>
+      <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Book a free clarity chat</a>
       <a href="/clarity-check/" data-clarity-cta class="rounded-full border border-white/50 px-6 py-3 font-medium hover:bg-white/10 transition">Take the Clarity Check</a>
     </div>
   </div>
@@ -86,7 +86,7 @@ get_header();
     <h2 class="font-display font-semibold text-3xl md:text-4xl">Talk it through with us.</h2>
     <p class="mt-3 text-white/80">Book a free clarity chat, or see where you stand in two minutes.</p>
     <div class="mt-7 flex flex-wrap justify-center gap-3">
-      <a href="/#book" class="rounded-full bg-brand text-ink px-7 py-3.5 font-semibold hover:bg-white transition">Book a free clarity chat</a>
+      <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="rounded-full bg-brand text-ink px-7 py-3.5 font-semibold hover:bg-white transition">Book a free clarity chat</a>
       <a href="/clarity-check/" data-clarity-cta class="rounded-full border border-white/50 px-7 py-3.5 font-medium hover:bg-white/10 transition">Take the Clarity Check</a>
     </div>
   </div>

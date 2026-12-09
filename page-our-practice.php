@@ -17,7 +17,7 @@ get_header();
       <p class="mt-5 text-lg text-white/85">About Business Bookkeeping is a Registered BAS Agent practice founded by Jacqui Cubis in 2008. We keep the books right for businesses in Sydney, the Central Coast and beyond, and explain what the numbers mean.</p>
       <div class="mt-8 flex flex-wrap gap-3">
         <a href="#team" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Meet the team</a>
-        <a href="/#book" class="rounded-full border border-white/50 px-6 py-3 font-medium hover:bg-white/10 transition">Book a free clarity chat</a>
+        <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="rounded-full border border-white/50 px-6 py-3 font-medium hover:bg-white/10 transition">Book a free clarity chat</a>
       </div>
     </div>
     <div class="relative">
@@ -152,7 +152,7 @@ get_header();
   <h2 class="font-display font-semibold text-4xl md:text-5xl leading-tight">Let's talk about your numbers.</h2>
   <p class="mt-4 text-lg text-ink/75">Book a free clarity chat, or read what our clients say.</p>
   <div class="mt-8 flex flex-wrap justify-center gap-3">
-    <a href="/#book" class="rounded-full bg-brand text-ink px-7 py-3.5 font-semibold hover:bg-ink hover:text-white transition">Book a free clarity chat</a>
+    <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="rounded-full bg-brand text-ink px-7 py-3.5 font-semibold hover:bg-ink hover:text-white transition">Book a free clarity chat</a>
     <a href="/client-stories/" class="rounded-full border-2 border-ink px-7 py-3.5 font-semibold hover:bg-ink hover:text-white transition">Read client stories</a>
   </div>
 </section>

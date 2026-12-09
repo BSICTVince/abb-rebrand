@@ -17,7 +17,7 @@ get_header();
     <h1 class="mt-6 font-display font-semibold text-4xl sm:text-5xl lg:text-6xl leading-[1.05] max-w-3xl">Bookkeeping, BAS and payroll services, <span class="text-brand">explained.</span></h1>
     <p class="mt-5 text-lg text-white/85 max-w-xl">Registered BAS Agents for trades, construction and manufacturing businesses with staff in Sydney, the Central Coast and beyond. Every service comes with a plain-English explanation of what it means for you.</p>
     <div class="mt-8 flex flex-wrap gap-3">
-      <a href="/#book" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Book a free clarity chat</a>
+      <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Book a free clarity chat</a>
       <a href="/clarity-check/" data-clarity-cta class="rounded-full border border-white/50 px-6 py-3 font-medium hover:bg-white/10 transition">Not sure? Take the Clarity Check</a>
     </div>
   </div>
@@ -152,7 +152,7 @@ get_header();
   <p class="mt-4 text-lg text-ink/75">Take the 2-minute Clarity Check to see which plan fits, or talk it through with us.</p>
   <div class="mt-8 flex flex-wrap justify-center gap-3">
     <a href="/clarity-check/" data-clarity-cta class="rounded-full bg-ink text-white px-7 py-3.5 font-semibold hover:bg-black transition">Take the Clarity Check</a>
-    <a href="/#book" class="rounded-full bg-brand text-ink px-7 py-3.5 font-semibold hover:bg-ink hover:text-white transition">Book a free clarity chat</a>
+    <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="rounded-full bg-brand text-ink px-7 py-3.5 font-semibold hover:bg-ink hover:text-white transition">Book a free clarity chat</a>
   </div>
 </section>
 </main>

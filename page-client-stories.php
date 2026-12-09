@@ -135,7 +135,7 @@ get_header();
     <p class="mt-4 text-lg text-ink/75">See where your numbers stand in two minutes, or talk it through with us.</p>
     <div class="mt-8 flex flex-wrap justify-center gap-3">
       <a href="/clarity-check/" data-clarity-cta class="rounded-full bg-ink text-white px-7 py-3.5 font-semibold hover:bg-black transition">Take the Clarity Check</a>
-      <a href="/#book" class="rounded-full bg-brand text-ink px-7 py-3.5 font-semibold hover:bg-ink hover:text-white transition">Book a free clarity chat</a>
+      <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="rounded-full bg-brand text-ink px-7 py-3.5 font-semibold hover:bg-ink hover:text-white transition">Book a free clarity chat</a>
     </div>
   </div>
 </section>
