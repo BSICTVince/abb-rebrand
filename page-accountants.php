@@ -7,7 +7,25 @@
 abb_page('accountants');
 get_header();
 ?>
-[15px] text-ink/75">We are Registered BAS Agents. We prepare and lodge BAS, IAS and payroll reporting for the client once they have nominated us.</p></article>
+<main id="main">
+<section class="bg-black text-white">
+  <div class="mx-auto max-w-7xl px-4 md:px-6 py-14 md:py-20 max-w-4xl">
+    <nav class="text-sm text-white/60" aria-label="Breadcrumb"><a href="/" class="hover:text-white">Home</a> <span class="mx-2">/</span> For Accountants</nav>
+    <h1 class="mt-6 font-display font-semibold text-4xl sm:text-5xl leading-[1.05]">We work alongside your accountant, <span class="text-brand">not around them.</span></h1>
+    <p class="mt-5 text-lg text-white/85 max-w-2xl">Accountants and advisers are central to how we work. We keep your clients' books up to date and tidy, lodge BAS and payroll on time, and keep you in the loop when the client authorises us to.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="/contact-us/" class="rounded-full bg-brand text-ink px-7 py-3.5 font-semibold hover:bg-white transition">Refer a client</a>
+      <a href="/#book" class="rounded-full border-2 border-white px-7 py-3.5 font-semibold hover:bg-white hover:text-ink transition">Book a free chat</a>
+    </div>
+  </div>
+</section>
+<section class="bg-sand">
+  <div class="mx-auto max-w-7xl px-4 md:px-6 py-16 md:py-20">
+    <p class="eyebrow text-ink/60 mb-3">What your clients get</p>
+    <h2 class="font-display font-semibold text-3xl md:text-4xl leading-tight max-w-2xl">Clean books, ready when you need them.</h2>
+    <div class="mt-10 grid md:grid-cols-3 gap-5">
+      <article class="rounded-3xl bg-white p-6 ring-1 ring-black/5"><h3 class="font-display font-semibold text-xl">Books kept up to date</h3><p class="mt-2 text-[15px] text-ink/75">Bank feeds reconciled and receipts matched in Xero, QuickBooks or Dext, so you are not chasing records at year-end.</p></article>
+      <article class="rounded-3xl bg-white p-6 ring-1 ring-black/5"><h3 class="font-display font-semibold text-xl">BAS and payroll lodged on time</h3><p class="mt-2 text-[15px] text-ink/75">We are Registered BAS Agents. We prepare and lodge BAS, IAS and payroll reporting for the client once they have nominated us.</p></article>
       <article class="rounded-3xl bg-white p-6 ring-1 ring-black/5"><h3 class="font-display font-semibold text-xl">You stay in the loop</h3><p class="mt-2 text-[15px] text-ink/75">When the client authorises us, we liaise with you directly and answer your questions about their books.</p></article>
     </div>
     <p class="mt-8 max-w-3xl text-[15px] text-ink/75">We are Registered BAS Agents, not tax agents. We explain the business numbers and what they mean. Tax advice stays with you.</p>

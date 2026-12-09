@@ -7,7 +7,18 @@
 abb_page('software');
 get_header();
 ?>
-m hover:bg-white/10 transition">How moving to the cloud works</a>
+<main id="main">
+<!-- HERO -->
+<section class="relative isolate overflow-hidden bg-black text-white">
+  <img fetchpriority="high" src="<?php echo esc_url(get_theme_file_uri('assets/img/hero/abb-hero-05.webp')); ?>" alt="Close-up of a laptop showing cyan bookkeeping charts" class="absolute inset-0 -z-20 h-full w-full object-cover">
+  <div class="absolute inset-0 -z-10 bg-black/55 md:bg-transparent md:bg-gradient-to-r from-black/85 via-black/60 to-black/20"></div>
+  <div class="mx-auto max-w-7xl px-4 md:px-6 py-16 md:py-24">
+    <nav class="text-sm text-white/60" aria-label="Breadcrumb"><a href="/" class="hover:text-white">Home</a> <span class="mx-2">/</span> Software</nav>
+    <h1 class="mt-6 font-display font-semibold text-4xl sm:text-5xl lg:text-6xl leading-[1.05] max-w-3xl">Cloud accounting software: <span class="text-brand">Xero, QuickBooks, Dext and Hubdoc.</span></h1>
+    <p class="mt-5 text-lg text-white/85 max-w-xl">Smart software does the routine work. We set it up, keep it running, and explain what it's telling you.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="/#book" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Book a free clarity chat</a>
+      <a href="#cloud-accounting" class="rounded-full border border-white/50 px-6 py-3 font-medium hover:bg-white/10 transition">How moving to the cloud works</a>
     </div>
   </div>
 </section>

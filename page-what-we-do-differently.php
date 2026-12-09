@@ -7,12 +7,6 @@
 abb_page('what-we-do-differently');
 get_header();
 ?>
-rity-cta class="lg:hidden rounded-full border-2 border-ink px-5 py-3 text-center font-semibold normal-case">Free Clarity Check</a>
-      <a href="/#book" class="lg:hidden rounded-full bg-brand text-ink px-5 py-3 text-center font-semibold normal-case">Book A Call</a>
-    </nav>
-  </header>
-</div>
-
 <main id="main">
 <section class="bg-sand">
   <div class="mx-auto max-w-7xl px-4 md:px-6 py-14 md:py-20 grid lg:grid-cols-[1.3fr_1fr] gap-10 items-center">

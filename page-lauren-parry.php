@@ -7,7 +7,15 @@
 abb_page('lauren-parry');
 get_header();
 ?>
-lg:text-6xl leading-[1.05] max-w-3xl">From messy books to a business focused on <span class="text-brand">growth.</span></h1>
+<main id="main">
+<!-- 1. HEADLINE = THE RESULT -->
+<section class="relative isolate overflow-hidden bg-black text-white">
+  <img src="<?php echo esc_url(get_theme_file_uri('assets/img/hero/abb-hero-03.webp')); ?>" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover">
+  <div class="absolute inset-0 -z-10 bg-black/55 md:bg-transparent md:bg-gradient-to-r from-black/85 via-black/55 to-black/10"></div>
+  <div class="mx-auto max-w-7xl px-4 md:px-6 pt-14 pb-36 md:pt-24 md:pb-44">
+    <nav class="text-sm text-white/60" aria-label="Breadcrumb"><a href="/" class="hover:text-white">Home</a> <span class="mx-2">/</span> <a href="/client-stories/" class="hover:text-white">Client stories</a> <span class="mx-2">/</span> Lauren</nav>
+    <p class="mt-6 inline-flex items-center gap-2 rounded-full bg-[#FBBC04] px-3 py-1 text-xs font-semibold text-ink">Draft: needs Lauren's approval before publishing</p>
+    <h1 class="mt-5 font-display font-semibold text-4xl sm:text-5xl lg:text-6xl leading-[1.05] max-w-3xl">From messy books to a business focused on <span class="text-brand">growth.</span></h1>
     <p class="mt-5 text-lg text-white/85 max-w-xl">She started with books in a mess and "minimal" understanding of accounting. Three years later, the numbers are accurate and her attention is on growing the business.</p>
   </div>
 </section>

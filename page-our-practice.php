@@ -7,7 +7,13 @@
 abb_page('our-practice');
 get_header();
 ?>
-eading-[1.05]">Our practice: Registered BAS Agents <span class="text-brand">since 2008.</span></h1>
+<main id="main">
+<!-- HERO: text left, team photo right (faces never under text) -->
+<section class="bg-black text-white">
+  <div class="mx-auto max-w-7xl px-4 md:px-6 py-14 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <nav class="text-sm text-white/60" aria-label="Breadcrumb"><a href="/" class="hover:text-white">Home</a> <span class="mx-2">/</span> Our Practice</nav>
+      <h1 class="mt-6 font-display font-semibold text-4xl sm:text-5xl leading-[1.05]">Our practice: Registered BAS Agents <span class="text-brand">since 2008.</span></h1>
       <p class="mt-5 text-lg text-white/85">About Business Bookkeeping is a Registered BAS Agent practice founded by Jacqui Cubis in 2008. We keep the books right for businesses in Sydney, the Central Coast and beyond, and explain what the numbers mean.</p>
       <div class="mt-8 flex flex-wrap gap-3">
         <a href="#team" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Meet the team</a>

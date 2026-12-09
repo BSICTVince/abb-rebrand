@@ -7,20 +7,6 @@
 abb_page('knowledgebase');
 get_header();
 ?>
-nsition">Book A Call</a>
-      </div>
-      <button id="menuBtn" class="min-[1440px]:hidden p-2 -mr-2 text-ink" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
-        <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-    </div>
-    <nav id="mobileNav" class="hidden min-[1440px]:hidden border-t border-black/10 px-4 py-4 flex flex-col gap-3 text-black uppercase text-sm font-semibold font-[Montserrat]" aria-label="Mobile">
-      <a href="/what-we-do-differently/">What we do differently</a><a href="/services/">Services</a><a href="/our-practice/">Our Practice</a><a href="/accountants/">For Accountants</a><a href="/client-stories/">Client Stories</a><a href="/software/">Software</a><a href="/resources/">Content Hub</a><a href="/contact-us/">Contact Us</a>
-      <a href="/clarity-check/" data-clarity-cta class="lg:hidden rounded-full border-2 border-ink px-5 py-3 text-center font-semibold normal-case">Free Clarity Check</a>
-      <a href="/#book" class="lg:hidden rounded-full bg-brand text-ink px-5 py-3 text-center font-semibold normal-case">Book A Call</a>
-    </nav>
-  </header>
-</div>
-
 <main id="main">
 <section class="bg-black text-white">
   <div class="mx-auto max-w-7xl px-4 md:px-6 py-14 md:py-20">

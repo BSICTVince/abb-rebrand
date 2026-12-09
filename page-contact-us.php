@@ -7,7 +7,25 @@
 abb_page('contact-us');
 get_header();
 ?>
-<label class="block"><span class="text-sm font-semibold">First name *</span><input name="first" required autocomplete="given-name" class="mt-1 w-full rounded-xl border-2 border-black/10 px-4 py-3 outline-none focus:border-brand"></label>
+<main id="main">
+<!-- HERO -->
+<section class="bg-black text-white">
+  <div class="mx-auto max-w-7xl px-4 md:px-6 py-14 md:py-20">
+    <nav class="text-sm text-white/60" aria-label="Breadcrumb"><a href="/" class="hover:text-white">Home</a> <span class="mx-2">/</span> Contact Us</nav>
+    <h1 class="mt-6 font-display font-semibold text-4xl sm:text-5xl lg:text-6xl leading-[1.05] max-w-3xl">Contact About Business Bookkeeping. <span class="text-brand">Let's talk about your numbers.</span></h1>
+    <p class="mt-5 text-lg text-white/85 max-w-xl">Send an enquiry, book a free chat, or call us. Registered BAS Agents helping businesses in Sydney, the Central Coast and beyond.</p>
+  </div>
+</section>
+
+<section class="mx-auto max-w-7xl px-4 md:px-6 py-14 md:py-20 grid lg:grid-cols-[1.35fr_1fr] gap-8 items-start">
+
+  <!-- ENQUIRY FORM: same fields as the live WPForms form; on WordPress this is the real WPForms shortcode -->
+  <form id="enquiry" class="min-w-0 rounded-3xl bg-white p-7 md:p-10 ring-1 ring-black/10 shadow-sm" novalidate>
+    <h2 class="font-display font-semibold text-3xl">Send us an enquiry</h2>
+    <p class="mt-2 text-ink/65">Tell us a little about your business and what you need. Fields marked * are required.</p>
+
+    <div class="mt-7 grid sm:grid-cols-2 gap-4">
+      <label class="block"><span class="text-sm font-semibold">First name *</span><input name="first" required autocomplete="given-name" class="mt-1 w-full rounded-xl border-2 border-black/10 px-4 py-3 outline-none focus:border-brand"></label>
       <label class="block"><span class="text-sm font-semibold">Business name</span><input name="business" autocomplete="organization" class="mt-1 w-full rounded-xl border-2 border-black/10 px-4 py-3 outline-none focus:border-brand"></label>
       <label class="block"><span class="text-sm font-semibold">Email *</span><input name="email" type="email" required autocomplete="email" class="mt-1 w-full rounded-xl border-2 border-black/10 px-4 py-3 outline-none focus:border-brand"></label>
       <label class="block"><span class="text-sm font-semibold">Phone *</span><input name="phone" type="tel" required autocomplete="tel" class="mt-1 w-full rounded-xl border-2 border-black/10 px-4 py-3 outline-none focus:border-brand"></label>

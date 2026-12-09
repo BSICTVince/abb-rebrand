@@ -7,7 +7,22 @@
 abb_page('client-stories');
 get_header();
 ?>
-ction>
+<main id="main">
+<!-- HERO -->
+<section class="relative isolate overflow-hidden bg-black text-white">
+  <img src="<?php echo esc_url(get_theme_file_uri('assets/img/hero/abb-hero-07.webp')); ?>" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover">
+  <div class="absolute inset-0 -z-10 bg-black/55 md:bg-transparent md:bg-gradient-to-r from-black/85 via-black/55 to-black/10"></div>
+  <div class="mx-auto max-w-7xl px-4 md:px-6 py-16 md:py-28">
+    <nav class="text-sm text-white/60" aria-label="Breadcrumb"><a href="/" class="hover:text-white">Home</a> <span class="mx-2">/</span> Client stories</nav>
+    <p class="mt-6 eyebrow text-brand">Client stories</p>
+    <h1 class="mt-3 font-display font-semibold text-4xl sm:text-5xl lg:text-6xl leading-[1.05] max-w-3xl"><span class="sr-only">Client stories: </span>Working with AI, <span class="text-brand">not replaced by it.</span></h1>
+    <p class="mt-5 text-lg text-white/85 max-w-xl">Real businesses, real results. Smart software does the routine work; people who know the business explain the numbers, so owners get time back for family.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="#stories" class="rounded-full bg-brand text-ink px-6 py-3 font-semibold hover:bg-white transition">Read the stories</a>
+      <a href="/clarity-check/" data-clarity-cta class="rounded-full border border-white/50 px-6 py-3 font-medium hover:bg-white/10 transition">Take the Clarity Check</a>
+    </div>
+  </div>
+</section>
 
 <!-- WHY NOW: AI context, sourced -->
 <section class="mx-auto max-w-7xl px-4 md:px-6 py-16 md:py-24">
