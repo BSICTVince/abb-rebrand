@@ -3,10 +3,30 @@ Theme Name: About Business Bookkeeping
 Theme URI: https://aboutbusinessbooks.com.au/
 Author: About Business Bookkeeping
 Description: The "Your numbers, explained. Your next step, clear." rebrand as a standalone WordPress theme. Tailwind CSS (compiled, no CDN), GSAP ScrollTrigger scroll-story hero, real blog and guide templates, forms that save to WordPress and email the team.
-Version: 1.0.3
+Version: 1.0.0
 Requires at least: 6.4
 Requires PHP: 8.0
 License: Proprietary
 Text Domain: abb
 */
 /* Layout and colours come from assets/css/tailwind.css (built from the preview's Tailwind classes). Keep this file small. */
+
+/* Desktop nav: keep clear space after the logo and sit a little more compact. */
+@media (min-width: 1440px) {
+	header nav[aria-label="Main"] { margin-left: 2.75rem; gap: 1rem; font-size: 12.5px; letter-spacing: 0.01em; }
+}
+
+/* Tailwind classes the templates use that the built assets/css/tailwind.css does not include. */
+.border-white { border-color: #fff; }
+.bg-\[\#FBBC04\] { background-color: #fbbc04; }
+.left-5 { left: 1.25rem; }
+.pb-36 { padding-bottom: 9rem; }
+.to-black\/20 { --tw-gradient-to: rgba(0,0,0,.2) var(--tw-gradient-to-position); }
+@media (min-width: 768px) {
+	.md\:pt-24 { padding-top: 6rem; }
+	.md\:pb-44 { padding-bottom: 11rem; }
+}
+@media (min-width: 1024px) {
+	.lg\:grid-cols-\[1\.35fr_1fr\] { grid-template-columns: 1.35fr 1fr; }
+	.lg\:grid-cols-\[minmax\(0\,22rem\)_1fr\] { grid-template-columns: minmax(0, 22rem) 1fr; }
+}

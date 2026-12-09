@@ -19,6 +19,27 @@
       .catch(() => ({ ok: false, message: 'Sorry, that did not go through. Please call us on 1300 710 863.' }));
   };
 
+  // ---- Calendly popup: any link to the booking page opens as a popup instead of leaving the site.
+  // The Calendly files load on the first hover, touch or click, so other visits stay light.
+  let calendlyLoad;
+  const loadCalendly = () => calendlyLoad || (calendlyLoad = new Promise((resolve, reject) => {
+    const css = document.createElement('link');
+    css.rel = 'stylesheet'; css.href = 'https://assets.calendly.com/assets/external/widget.css';
+    document.head.appendChild(css);
+    const js = document.createElement('script');
+    js.src = 'https://assets.calendly.com/assets/external/widget.js'; js.async = true;
+    js.onload = () => resolve(window.Calendly); js.onerror = reject;
+    document.head.appendChild(js);
+  }));
+  const calendlyLink = e => e.target.closest && e.target.closest('a[href^="https://calendly.com/jacquicubis"]');
+  ['pointerover', 'touchstart'].forEach(t => document.addEventListener(t, e => { if (calendlyLink(e)) loadCalendly().catch(() => {}); }, { passive: true, once: false }));
+  document.addEventListener('click', e => {
+    const a = calendlyLink(e);
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    loadCalendly().then(C => C.initPopupWidget({ url: a.href })).catch(() => window.open(a.href, '_blank', 'noopener'));
+  });
+
   // ---- mobile menu
   const mb = document.getElementById('menuBtn'), mn = document.getElementById('mobileNav');
   if (mb && mn) {

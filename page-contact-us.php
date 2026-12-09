@@ -74,7 +74,7 @@ get_header();
       <p class="eyebrow text-brand mb-2">Prefer to talk now?</p>
       <h2 class="font-display font-semibold text-2xl">Book a free clarity chat</h2>
       <p class="mt-2 text-white/80">Pick a time that suits you. Tell us what you're looking at, and we'll explain what the numbers mean in plain English.</p>
-      <a href="https://calendly.com/jacquicubis/chat-with-jacqui" class="mt-5 block rounded-full bg-brand text-ink py-3.5 text-center font-semibold hover:bg-white transition">Book a time</a>
+      <a href="https://calendly.com/jacquicubis/chat-with-jacqui" target="_blank" rel="noopener" class="mt-5 block rounded-full bg-brand text-ink py-3.5 text-center font-semibold hover:bg-white transition">Book a time</a>
     </div>
 
     <address class="not-italic rounded-3xl bg-sand p-7 space-y-4">
