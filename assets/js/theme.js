@@ -19,26 +19,44 @@
       .catch(() => ({ ok: false, message: 'Sorry, that did not go through. Please call us on 1300 710 863.' }));
   };
 
-  // ---- Calendly popup: any link to the booking page opens as a popup instead of leaving the site.
-  // The Calendly files load on the first hover, touch or click, so other visits stay light.
-  let calendlyLoad;
-  const loadCalendly = () => calendlyLoad || (calendlyLoad = new Promise((resolve, reject) => {
-    const css = document.createElement('link');
-    css.rel = 'stylesheet'; css.href = 'https://assets.calendly.com/assets/external/widget.css';
-    document.head.appendChild(css);
-    const js = document.createElement('script');
-    js.src = 'https://assets.calendly.com/assets/external/widget.js'; js.async = true;
-    js.onload = () => resolve(window.Calendly); js.onerror = reject;
-    document.head.appendChild(js);
-  }));
-  const calendlyLink = e => e.target.closest && e.target.closest('a[href^="https://calendly.com/jacquicubis"]');
-  ['pointerover', 'touchstart'].forEach(t => document.addEventListener(t, e => { if (calendlyLink(e)) loadCalendly().catch(() => {}); }, { passive: true, once: false }));
+  // ---- Booking modal: any link to the Calendly page opens in our own branded modal (no redirect).
+  const CAL = 'https://calendly.com/jacquicubis/chat-with-jacqui';
+  const calCss = '#abb-cal{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(10,12,16,.62);backdrop-filter:blur(4px)}'
+    + '#abb-cal.open{display:flex}'
+    + '#abb-cal .abb-cal-panel{position:relative;width:100%;max-width:1020px;height:min(92vh,780px);background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35);display:flex;flex-direction:column}'
+    + '#abb-cal .abb-cal-bar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;background:#0a0c10;color:#fff}'
+    + '#abb-cal .abb-cal-bar b{font-weight:600;font-size:16px}#abb-cal .abb-cal-bar span{opacity:.7;font-size:13px;margin-left:8px}'
+    + '#abb-cal button{width:36px;height:36px;border-radius:999px;border:0;background:#0cb4da;color:#0a0c10;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center}'
+    + '#abb-cal button:hover{background:#fff}'
+    + '#abb-cal .abb-cal-body{position:relative;flex:1;min-height:0;background:#fff}'
+    + '#abb-cal .abb-cal-load{position:absolute;inset:0;display:grid;place-items:center;color:#667;font-size:15px}'
+    + '#abb-cal iframe{position:relative;width:100%;height:100%;border:0;display:block}'
+    + '@media(max-width:640px){#abb-cal{padding:0}#abb-cal .abb-cal-panel{height:100%;border-radius:0}}';
+  let calEl, calLast;
+  const calBuild = () => {
+    const st = document.createElement('style'); st.textContent = calCss; document.head.appendChild(st);
+    calEl = document.createElement('div'); calEl.id = 'abb-cal'; calEl.setAttribute('role', 'dialog'); calEl.setAttribute('aria-modal', 'true'); calEl.setAttribute('aria-label', 'Book a free clarity chat');
+    calEl.innerHTML = '<div class="abb-cal-panel"><div class="abb-cal-bar"><div><b>Book a free clarity chat</b><span>15 min with Jacqui</span></div><button type="button" aria-label="Close booking">&times;</button></div><div class="abb-cal-body"><div class="abb-cal-load">Loading available times&hellip;</div></div></div>';
+    document.body.appendChild(calEl);
+    calEl.addEventListener('click', e => { if (e.target === calEl || e.target.closest('button')) calClose(); });
+  };
+  const calClose = () => { calEl.classList.remove('open'); document.documentElement.style.overflow = ''; const f = calEl.querySelector('iframe'); if (f) f.remove(); if (calLast) calLast.focus(); };
+  const calOpen = a => {
+    if (!calEl) calBuild();
+    calLast = a;
+    const f = document.createElement('iframe');
+    f.title = 'Book a free clarity chat with Jacqui';
+    f.src = CAL + '?embed_domain=' + location.hostname + '&embed_type=Inline&hide_event_type_details=1&hide_gdpr_banner=1&primary_color=0cb4da';
+    calEl.querySelector('.abb-cal-body').appendChild(f);
+    calEl.classList.add('open'); document.documentElement.style.overflow = 'hidden';
+    calEl.querySelector('button').focus();
+  };
   document.addEventListener('click', e => {
-    const a = calendlyLink(e);
+    const a = e.target.closest && e.target.closest('a[href^="https://calendly.com/jacquicubis"]');
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey) return;
-    e.preventDefault();
-    loadCalendly().then(C => C.initPopupWidget({ url: a.href })).catch(() => window.open(a.href, '_blank', 'noopener'));
+    e.preventDefault(); calOpen(a);
   });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && calEl && calEl.classList.contains('open')) calClose(); });
 
   // ---- mobile menu
   const mb = document.getElementById('menuBtn'), mn = document.getElementById('mobileNav');
