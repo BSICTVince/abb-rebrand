@@ -1,0 +1,12 @@
+/*
+Theme Name: About Business Bookkeeping
+Theme URI: https://aboutbusinessbooks.com.au/
+Author: About Business Bookkeeping
+Description: The "Your numbers, explained. Your next step, clear." rebrand as a standalone WordPress theme. Tailwind CSS (compiled, no CDN), GSAP ScrollTrigger scroll-story hero, real blog and guide templates, forms that save to WordPress and email the team.
+Version: 1.0.0
+Requires at least: 6.4
+Requires PHP: 8.0
+License: Proprietary
+Text Domain: abb
+*/
+/* Layout and colours come from assets/css/tailwind.css (built from the preview's Tailwind classes). Keep this file small. */
