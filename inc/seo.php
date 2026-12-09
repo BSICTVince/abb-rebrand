@@ -45,3 +45,22 @@ add_filter( 'rank_math/frontend/robots', function ( $robots ) {
 	if ( ABB_NOINDEX_CASE_STUDY && abb_current_page() === 'lauren-parry' ) { $robots['index'] = 'noindex'; $robots['follow'] = 'nofollow'; }
 	return $robots;
 } );
+
+/**
+ * Keep the XML sitemap to real, final, indexable URLs.
+ *  - category entries that duplicate a page (/guide/, /knowledgebase/) or only redirect (Uncategorized)
+ *  - the old Diagnostic Quiz page, which redirects to the Clarity Check
+ *  - Lauren's story while it is noindex (ABB_NOINDEX_CASE_STUDY)
+ */
+add_filter( 'rank_math/sitemap/entry', function ( $url, $type, $object ) {
+	if ( 'term' === $type && $object instanceof WP_Term && in_array( $object->slug, [ 'uncategorized', 'guide', 'knowledge-base' ], true ) ) {
+		return false;
+	}
+	if ( 'post' === $type && is_object( $object ) && ! empty( $object->ID ) ) {
+		// Rank Math passes a plain database row here, not a WP_Post, so look the slug up by ID.
+		$slug = get_post_field( 'post_name', (int) $object->ID );
+		if ( 'diagnostic-quiz' === $slug ) { return false; }
+		if ( ABB_NOINDEX_CASE_STUDY && 'lauren-parry' === $slug ) { return false; }
+	}
+	return $url;
+}, 10, 3 );

@@ -12,7 +12,7 @@ if ( ! defined( 'ABB_NOTIFY_EMAIL' ) ) { define( 'ABB_NOTIFY_EMAIL', 'hello@abou
 /** Keep Lauren's story out of Google until she approves it. Set to false in wp-config.php once approved. */
 if ( ! defined( 'ABB_NOINDEX_CASE_STUDY' ) ) { define( 'ABB_NOINDEX_CASE_STUDY', true ); }
 
-foreach ( [ 'setup', 'enqueue', 'seo', 'content', 'forms', 'starter-site' ] as $abb_inc ) {
+foreach ( [ 'setup', 'enqueue', 'seo', 'permalinks', 'content', 'forms', 'starter-site' ] as $abb_inc ) {
 	require_once get_template_directory() . '/inc/' . $abb_inc . '.php';
 }
 unset( $abb_inc );

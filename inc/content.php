@@ -2,9 +2,9 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 /** Guides are ordinary posts in the "guide" category (that is how the live site already stores them). */
-function abb_is_guide( $post = null ) { return has_category( 'guide', $post ); }
+function abb_is_guide( $post = null ) { return 'guide' === abb_post_section( $post ); }
 /** A knowledge base article: a post in the knowledge-base category (or one of its child categories) that is not also a guide. */
-function abb_is_kb( $post = null ) { return ! abb_is_guide( $post ) && has_category( 'knowledge-base', $post ); }
+function abb_is_kb( $post = null ) { return 'kb' === abb_post_section( $post ); }
 /** blog, guide or kb. Every article uses single.php; this picks the layout and the labels. */
 function abb_article_kind( $post = null ) { return abb_is_guide( $post ) ? 'guide' : ( abb_is_kb( $post ) ? 'kb' : 'blog' ); }
 
@@ -24,10 +24,14 @@ function abb_hidden_term_ids() {
 function abb_blog_excluded_term_ids() {
 	$ids = [];
 	foreach ( [ 'guide', 'knowledge-base' ] as $slug ) { $t = get_category_by_slug( $slug ); if ( $t ) { $ids[] = $t->term_id; } }
-	return $ids;
+	// category__not_in does not cover child categories, so list every Knowledge Base topic too
+	$kb = abb_kb_root_id();
+	if ( $kb ) { $ids = array_merge( $ids, array_map( 'intval', (array) get_term_children( $kb, 'category' ) ) ); }
+	return array_values( array_unique( $ids ) );
 }
 function abb_primary_topic( $post_id = null ) {
 	$post_id = $post_id ?: get_the_ID();
+	if ( 'kb' === abb_post_section( $post_id ) && ( $kb_topic = abb_post_topic( $post_id ) ) ) { return $kb_topic; }
 	$cats = array_filter( get_the_category( $post_id ), function ( $c ) { return ! in_array( $c->term_id, abb_hidden_term_ids(), true ); } );
 	return $cats ? reset( $cats ) : null;
 }

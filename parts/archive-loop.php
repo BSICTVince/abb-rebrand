@@ -1,8 +1,8 @@
 <main id="main">
 <section class="bg-black text-white">
   <div class="mx-auto max-w-7xl px-4 md:px-6 py-14 md:py-20">
-    <nav class="text-sm text-white/60" aria-label="Breadcrumb"><a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="hover:text-white">Home</a> <span class="mx-2">/</span> <a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>" class="hover:text-white">Blog</a></nav>
-    <h1 class="mt-6 font-display font-semibold text-4xl sm:text-5xl leading-[1.05]"><?php echo is_search() ? 'Search: ' . esc_html( get_search_query() ) : esc_html( get_the_archive_title() ); ?></h1>
+    <nav class="text-sm text-white/60" aria-label="Breadcrumb"><a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="hover:text-white">Home</a> <span class="mx-2">/</span> <?php $abb_kb_topic = is_category() && abb_term_in_kb( get_queried_object_id() ); ?><a href="<?php echo esc_url( home_url( $abb_kb_topic ? '/knowledgebase/' : '/blog/' ) ); ?>" class="hover:text-white"><?php echo $abb_kb_topic ? 'Knowledge Base' : 'Blog'; ?></a></nav>
+    <h1 class="mt-6 font-display font-semibold text-4xl sm:text-5xl leading-[1.05]"><?php echo is_search() ? 'Search: ' . esc_html( get_search_query() ) : esc_html( ( is_category() || is_tag() ) ? single_term_title( '', false ) : wp_strip_all_tags( get_the_archive_title() ) ); ?></h1>
   </div>
 </section>
 <section class="mx-auto max-w-7xl px-4 md:px-6 py-12 md:py-16">
